@@ -1,0 +1,53 @@
+# This .gitignore is suitable for Unity projects
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+sysinfo/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+
+# Asset meta data should be tracked
+!/[Aa]ssets/**/*.meta
+
+# Uncomment if you have the Unity Cache Server
+# [Uu]ser[Dd]ata/Unity/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Visual Studio
+.vs/
+.vscode/
+*.psess
+*.vsp
+*.sublime-workspace
+*.sublime-project
+
+# Rider
+.idea/
+*.sln.iml
+
+# Build results
+*.apk
+*.aab
+*.unitypackage
